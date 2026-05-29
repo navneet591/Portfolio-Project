@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucky Bisht | Interior Designer</title>
+    <meta name="description" content="Award-winning interior designer crafting timeless, soulful spaces that reflect your story.">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Particle Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-monogram">L·B</div>
+            <div class="loader-tagline">Curating your world…</div>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Lucky <em>Bisht</em></div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home"     class="nav-link active">Home</a></li>
+                <li><a href="#about"    class="nav-link">About</a></li>
+                <li><a href="#skills"   class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact"  class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- ══════════════ HERO ══════════════ -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge" data-aos="fade-down" data-aos-delay="200">
+                    <span class="badge-dot"></span>
+                    Portfolio
+                </div>
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="300">
+                    <span class="greeting"></span>
+                    <span class="name-highlight">Lucky Bisht</span>
+                    <span class="role-text"><span class="typed-text"></span><span class="cursor-blink">|</span></span>
+                </h1>
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="500">
+                    I'm <strong>Lucky Bisht</strong>— a passionate interior designer at the start of my creative journey. I love transforming ideas into inspiring spaces that balance style, comfort, and personality. My goal is to create interiors that feel welcoming, meaningful, and truly <em>yours</em>.
+                </p>
+                <div class="hero-actions" data-aos="fade-up" data-aos-delay="600">
+                    <a href="#projects" class="btn btn-primary"><i class="fas fa-eye"></i> View Portfolio</a>
+                    <a href="#contact"  class="btn btn-secondary"><i class="fas fa-feather-alt"></i> Let's Talk</a>
+                </div>
+
+            </div>
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="400">
+                <div class="hero-image-frame">
+                    <div class="frame-inner">
+                        <div class="room-illustration">
+                            <div class="room-wall"></div>
+                            <div class="room-floor"></div>
+                            <div class="room-sofa">
+                                <div class="sofa-body"></div>
+                                <div class="sofa-cushion c1"></div>
+                                <div class="sofa-cushion c2"></div>
+                                <div class="sofa-cushion c3"></div>
+                                <div class="sofa-leg l1"></div>
+                                <div class="sofa-leg l2"></div>
+                            </div>
+                            <div class="room-plant">
+                                <div class="plant-pot"></div>
+                                <div class="plant-stem"></div>
+                                <div class="plant-leaf pl1"></div>
+                                <div class="plant-leaf pl2"></div>
+                                <div class="plant-leaf pl3"></div>
+                            </div>
+                            <div class="room-lamp">
+                                <div class="lamp-shade"></div>
+                                <div class="lamp-pole"></div>
+                                <div class="lamp-base"></div>
+                                <div class="lamp-glow"></div>
+                            </div>
+                            <div class="room-table">
+                                <div class="table-top"></div>
+                                <div class="table-leg tl1"></div>
+                                <div class="table-leg tl2"></div>
+                                <div class="table-book"></div>
+                                <div class="table-vase"></div>
+                            </div>
+                            <div class="room-rug"></div>
+                            <div class="room-artwork">
+                                <div class="artwork-frame">
+                                    <div class="artwork-inner"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="frame-tag">Living Room</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════ ABOUT ══════════════ -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">— About Me</span>
+                <h2 class="section-title">A designer who <span class="gradient-text">listens first</span></h2>
+                <p class="section-subtitle">Great interiors don't begin with mood boards — they begin with understanding who you are.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-block" data-aos="fade-right" data-aos-delay="200">
+                    <div class="about-img-placeholder">
+                        <div class="img-geo-1"></div>
+                        <div class="img-geo-2"></div>
+                        <div class="img-initials">L·B</div>
+                    </div>
+
+                </div>
+                <div class="about-text" data-aos="fade-left" data-aos-delay="300">
+                    <p class="about-lead">I believe every room holds the potential for beauty — it simply needs a thoughtful hand to reveal it.</p>
+                    <p>With a strong foundation in spatial planning and interior aesthetics, I focus on designing environments that balance elegance with everyday comfort. <em>alive</em>.</p>
+                    <p>My work blends technical precision with creative storytelling — shaping residential and commercial spaces that are visually timeless and thoughtfully experienced. From concept development to material selection, I believe every detail should contribute to a cohesive and meaningful atmosphere.</p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Specialising in residential, hospitality & boutique retail</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Fluent in English & Hindi</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Sustainable & ethically sourced materials by default</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>3D visualisation & technical drawings in-house</span>
+                        </div>
+                    </div>
+                    <div class="about-actions">
+                        <a href="#contact" class="btn btn-primary"><i class="fas fa-feather-alt"></i> Start a Conversation</a>
+                        <a href="Lucky Bisht Resume.pdf" class="btn btn-outline" download><i class="fas fa-download"></i> Download Resume</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════ EXPERTISE / SKILLS ══════════════ -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">— Skills</span>
+                <h2 class="section-title">What I bring to <span class="gradient-text">every project</span></h2>
+                <p class="section-subtitle">A full spectrum of design disciplines, delivered with precision and warmth.</p>
+            </div>
+            <div class="skills-grid skills-grid--4">
+
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-icon"><i class="fas fa-drafting-compass"></i></div>
+                    <h3>AutoCAD</h3>
+                    <p>Precision floor plans, technical drawings, and construction documentation crafted to exact architectural standards.</p>
+                </div>
+
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-icon"><i class="fas fa-cube"></i></div>
+                    <h3>SketchUp</h3>
+                    <p>Intuitive 3D modelling for spatial planning and concept development — bringing layouts to life before construction begins.</p>
+                </div>
+
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-icon"><i class="fas fa-sun"></i></div>
+                    <h3>V-Ray</h3>
+                    <p>Photo-realistic renders with ray-traced lighting and material accuracy — letting clients visualise every detail before build.</p>
+                </div>
+
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-icon"><i class="fas fa-image"></i></div>
+                    <h3>Photoshop</h3>
+                    <p>Polished presentation boards, mood boards, and post-production of renders to communicate design vision with clarity.</p>
+                </div>
+
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- ══════════════ PROJECTS ══════════════ -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">— Selected Work</span>
+                <h2 class="section-title">Spaces I've <span class="gradient-text">brought to life</span></h2>
+                <p class="section-subtitle">A curated selection from eight years of residential and commercial design.</p>
+            </div>
+
+            <!-- Filter -->
+            <div class="project-filters" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="plan and commercial">Plan & Commercial</button>
+                <button class="filter-btn" data-filter="3d">3D</button>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+
+    <!-- Office Plans (merged) -->
+    <div class="project-card featured office-plans-card" data-category="commercial" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-thumb">
+            <img src="project1.jpg" alt="Office Plans">
+            <div class="project-overlay">
+                <span class="project-link office-overlay-btn"><i class="fas fa-layer-group"></i> View All Plans</span>
+            </div>
+            <span class="project-category-badge">Commercial</span>
+            <span class="plan-count-badge">4 Plans</span>
+        </div>
+        <div class="project-body">
+            <h3>Office Plans</h3>
+            <p>A complete set of office plans — structural grid layout with solar & daylight analysis, plus a full architectural layout with workstations, meeting rooms, brainstorming zones, sleeping pods, and support facilities.</p>
+            <div class="project-tags">
+                <span>Grid Plan</span><span>Architecture</span><span>Furniture</span><span>Ledger</span>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- hotel Plans (merged) -->
+    <div class="project-card featured hotel-plans-card" data-category="commercial" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-thumb">
+            <img src="project5.jpg" alt="Hotel Plans">
+            <div class="project-overlay">
+                <span class="project-link hotel-overlay-btn"><i class="fas fa-layer-group"></i> View All Plans</span>
+            </div>
+            <span class="project-category-badge">Commercial</span>
+            <span class="plan-count-badge">3 Plans</span>
+        </div>
+        <div class="project-body">
+            <h3>Hotel Plans</h3>
+            <p>The proposed hotel site plan is designed as a premium hospitality and event destination with efficient space planning and smooth circulation. The layout includes well-organized banquet lawns, hotel blocks, recreational amenities, landscaped open spaces, and dedicated parking areas. Separate guest and service movement zones ensure operational efficiency and convenience. Integrated facilities such as the swimming pool, spa, gym, and utility areas enhance the overall luxury experience while maintaining functional and aesthetic balance throughout the development.</p>
+            <div class="project-tags">
+                <span>Hotel Grid Plan</span><span>Hotel Bubble Diagram</span><span>Hotel Furniture Plan</span>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- Kitchen Plans (merged) -->
+    <div class="project-card featured kitchen-plans-card" data-category="plan and commercial" data-aos="fade-up" data-aos-delay="150">
+        <div class="project-thumb">
+            <img src="project8.jpg" alt="Kitchen Plans">
+            <div class="project-overlay">
+                <span class="project-link kitchen-overlay-btn"><i class="fas fa-layer-group"></i> View All Plans</span>
+            </div>
+            <span class="project-category-badge">Plan & Commercial</span>
+            <span class="plan-count-badge">11 Plans</span>
+        </div>
+        <div class="project-body">
+            <h3>Kitchen Plans</h3>
+            <p>A comprehensive kitchen design set covering layout, cabinetry, elevation, and 3D plans. From the initial spatial arrangement to detailed cabinet configurations and realistic 3D visualisations, this collection provides a complete roadmap for creating a functional and beautiful kitchen space.</p>
+            <div class="project-tags">
+                <span>Kitchen Plan</span>
+                <span>Bathroom plan</span>
+                <span>Living Room wall 1</span>
+                <span>Living Room wall 2</span>
+                <span>TV Unit</span>
+                <span>Studio Apartment</span>
+                <span>Plan and Elevation</span>
+                <span>Furniture Plan and Elevation 1</span>
+                <span>Furniture Plan and Elevation 2</span>
+                <span>Fasade</span>
+                <span>Furniture 3d Plan</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3d Plans (merged) -->
+    <div class="project-card featured bathroom-plans-card" data-category="3d" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-thumb">
+            <img src="project15.jpg" alt="3D Plans">
+            <div class="project-overlay">
+                <span class="project-link bathroom-overlay-btn"><i class="fas fa-layer-group"></i> View All Plans</span>
+            </div>
+            <span class="project-category-badge">3D</span>
+            <span class="plan-count-badge">3 Plans</span>
+        </div>
+        <div class="project-body">
+            <h3>3D Plans</h3>
+            <p>A collection of three-dimensional design plans for various room types, including brainstorming spaces, owner areas, and conference rooms. These plans provide a realistic visualization of the proposed designs and facilitate better communication between clients and designers.</p>
+            <div class="project-tags">
+                <span>Brainstorming Room</span><span>Owner Room</span><span>Conference Room</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Living Room Plans (merged) -->
+    <!-- <div class="project-card featured livingroom-plans-card" data-category="residential" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-thumb">
+            <img src="images/livingroom1.jpg" alt="Living Room Plans">
+            <div class="project-overlay">
+                <span class="project-link livingroom-overlay-btn"><i class="fas fa-layer-group"></i> View All Plans</span>
+            </div>
+            <span class="project-category-badge">Residential</span>
+            <span class="plan-count-badge">3 Plans</span>
+        </div>
+        <div class="project-body">
+            <h3>Living Room Plans</h3>
+            <p>A complete living room design set — from furniture layout and traffic flow to lighting positions and elevation details. Crafted to balance openness, comfort, and visual harmony for everyday living and entertaining.</p>
+            <div class="project-tags">
+                <span>Layout Plan</span><span>Furniture Plan</span><span>Elevation Plan</span>
+            </div>
+        </div>
+    </div> -->
+
+    <!-- Bedroom Plans (merged) -->
+    <!-- <div class="project-card featured bedroom-plans-card" data-category="residential" data-aos="fade-up" data-aos-delay="150">
+        <div class="project-thumb">
+            <img src="images/bedroom1.jpg" alt="Bedroom Plans">
+            <div class="project-overlay">
+                <span class="project-link bedroom-overlay-btn"><i class="fas fa-layer-group"></i> View All Plans</span>
+            </div>
+            <span class="project-category-badge">Residential</span>
+            <span class="plan-count-badge">3 Plans</span>
+        </div>
+        <div class="project-body">
+            <h3>Bedroom Plans</h3>
+            <p>A thoughtfully curated set of bedroom plans covering furniture arrangement, wardrobe layout, lighting design, and wall elevations. Each plan is designed to create a serene, personalised retreat that feels both luxurious and restful.</p>
+            <div class="project-tags">
+                <span>Layout Plan</span><span>Wardrobe Plan</span><span>Elevation Plan</span>
+            </div>
+        </div>
+    </div> -->
+
+    
+
+    <!-- Project 4 -->
+    <!-- <div class="project-card" data-category="commercial" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-thumb">
+            <img src="images/project4.jpg" alt="Maison Vert Concept Store">
+            <div class="project-overlay">
+                <button class="project-link" onclick="openImgLightbox('images/project4.jpg','Maison Vert — Concept Store')" title="View Fullscreen"><i class="fas fa-expand-alt"></i></button>
+                <button class="project-pdf-link" onclick="openProjectPdf('pdfs/maison-vert.pdf','Maison Vert — Concept Store')" title="View PDF"><i class="fas fa-file-pdf"></i></button>
+            </div>
+            <span class="project-category-badge">Commercial</span>
+        </div>
+        <div class="project-body">
+            <h3>Maison Vert — Concept Store</h3>
+            <p>A sustainable fashion boutique in Amsterdam designed to feel like a curated home — maximising dwell time through warmth and intimacy.</p>
+            <div class="project-meta">
+                <span><i class="fas fa-map-marker-alt"></i> Amsterdam, NL</span>
+                <span><i class="far fa-calendar"></i> 2022</span>
+            </div>
+            <div class="project-tags">
+                <span>Retail</span><span>Sustainable</span><span>220m²</span>
+            </div>
+        </div>
+    </div> -->
+
+    
+
+
+
+            </div><!-- /projects-grid -->
+        </div><!-- /container -->
+    </section>
+
+    <!-- ══════════════ CONTACT ══════════════ -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">— Get In Touch</span>
+                <h2 class="section-title">Let's create something <span class="gradient-text">beautiful together</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right" data-aos-delay="200">
+                    <h3>Start your design journey</h3>
+                    <p>Whether you're renovating a single room or a full villa, the first conversation is always free. I'd love to hear your vision.</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div><strong>Email</strong><span>luckybishtinteriors@gmail.com</span></div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div><strong>Phone</strong><span>+91 8527536019</span></div>
+                        </div>
+                        <div class="contact-item">
+                            
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper" data-aos="fade-left" data-aos-delay="200">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="project-type">Project Type</label>
+                            <input type="text" id="project-type" name="project-type" placeholder="">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Tell me about your space</label>
+                            <textarea id="message" name="message" rows="5" placeholder="" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                            <span class="btn-text"><i class="fas fa-feather-alt"></i> Send Message</span>
+                            <span class="btn-loading" style="display:none;"><i class="fas fa-spinner fa-spin"></i> Sending…</span>
+                        </button>
+                        <div id="form-success" class="form-success" style="display:none;">
+                            <i class="fas fa-check-circle"></i> Merci! I'll be in touch within 48 hours.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">Lucky <em>Bisht</em></div>
+                    <p>Creating spaces that honour beauty, comfort, and the stories of those who live in them.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Expertise</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><i class="fas fa-circle-dot"></i> Full Interior Design</li>
+                        <li><i class="fas fa-circle-dot"></i> Space Consultancy</li>
+                        <li><i class="fas fa-circle-dot"></i> 3D Visualisation</li>
+                        <li><i class="fas fa-circle-dot"></i> Furniture Curation</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2025</span> Lucky Bisht Interiors. All rights reserved.</p>
+                <p class="footer-quote"><em>"Every detail matters — especially the ones you don't notice."</em></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" title="Back to Top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ══ OFFICE PLANS MODAL ══ -->
+    <div id="office-modal-overlay" class="office-modal-overlay">
+        <div class="office-modal">
+            <div class="office-modal-header">
+                <div>
+                    <div class="office-modal-tag">Commercial</div>
+                    <div class="office-modal-title">Office Plans</div>
+                </div>
+                <button class="office-modal-close" id="office-modal-close">✕</button>
+            </div>
+            <div class="office-thumb-strip" id="office-thumb-strip"></div>
+            <div class="office-modal-viewer">
+                <div class="office-viewer-imgwrap">
+                    <img id="office-viewer-img" src="" alt=""/>
+                    <div class="office-viewer-actions">
+                        <button class="office-fullscreen-btn" id="office-fullscreen-btn" title="View fullscreen">
+                            <i class="fas fa-expand-alt"></i>
+                        </button>
+                        <button class="office-pdf-btn" id="office-pdf-btn" title="View PDF" style="display:none;">
+                            <i class="fas fa-file-pdf"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="office-viewer-info">
+                    <div class="office-viewer-name" id="office-viewer-name"></div>
+                    <div class="office-viewer-desc" id="office-viewer-desc"></div>
+                    <div class="office-viewer-chips" id="office-viewer-chips"></div>
+                    <div class="office-viewer-nav">
+                        <button class="office-nav-btn" id="office-prev">←</button>
+                        <span class="office-nav-counter" id="office-counter"></span>
+                        <button class="office-nav-btn" id="office-next">→</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ FULLSCREEN LIGHTBOX ══ -->
+    <div id="office-lightbox" class="office-lightbox">
+        <button class="lightbox-close" id="lightbox-close">✕</button>
+        <button class="lightbox-arrow lightbox-prev" id="lightbox-prev">‹</button>
+        <div class="lightbox-imgwrap">
+            <img id="lightbox-img" src="" alt=""/>
+        </div>
+        <button class="lightbox-arrow lightbox-next" id="lightbox-next">›</button>
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+
+    <!-- ══ PDF VIEWER OVERLAY ══ -->
+    <div id="office-pdf-overlay" class="office-pdf-overlay">
+        <div class="office-pdf-modal">
+            <div class="office-pdf-header">
+                <div class="office-pdf-title-wrap">
+                    <i class="fas fa-file-pdf" style="color:var(--gold);margin-right:10px;"></i>
+                    <span id="office-pdf-title"></span>
+                </div>
+                <div class="office-pdf-header-actions">
+                    <a id="office-pdf-download" href="#" download class="pdf-action-btn" title="Download PDF">
+                        <i class="fas fa-download"></i> Download
+                    </a>
+                    <a id="office-pdf-open" href="#" target="_blank" class="pdf-action-btn" title="Open in new tab">
+                        <i class="fas fa-external-link-alt"></i> Open
+                    </a>
+                    <button id="office-pdf-close" class="office-modal-close" title="Close">✕</button>
+                </div>
+            </div>
+            <div class="office-pdf-body">
+                <iframe id="office-pdf-frame" src="" title="PDF Viewer"></iframe>
+                <div class="pdf-fallback" id="pdf-fallback">
+                    <i class="fas fa-file-pdf"></i>
+                    <p>Your browser can't display this PDF inline.</p>
+                    <a id="pdf-fallback-link" href="#" target="_blank" class="btn btn-primary" style="margin-top:16px;">
+                        <i class="fas fa-external-link-alt"></i> Open PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ HOTEL PLANS MODAL ══ -->
+    <div id="hotel-modal-overlay" class="office-modal-overlay">
+        <div class="office-modal">
+            <div class="office-modal-header">
+                <div>
+                    <div class="office-modal-tag">Hospitality</div>
+                    <div class="office-modal-title">Hotel Plans</div>
+                </div>
+                <button class="office-modal-close" id="hotel-modal-close">✕</button>
+            </div>
+            <div class="office-thumb-strip" id="hotel-thumb-strip"></div>
+            <div class="office-modal-viewer">
+                <div class="office-viewer-imgwrap">
+                    <img id="hotel-viewer-img" src="" alt=""/>
+                    <div class="office-viewer-actions">
+                        <button class="office-fullscreen-btn" id="hotel-fullscreen-btn" title="View fullscreen">
+                            <i class="fas fa-expand-alt"></i>
+                        </button>
+                        <button class="office-pdf-btn" id="hotel-pdf-btn" title="View PDF" style="display:none;">
+                            <i class="fas fa-file-pdf"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="office-viewer-info">
+                    <div class="office-viewer-name" id="hotel-viewer-name"></div>
+                    <div class="office-viewer-desc" id="hotel-viewer-desc"></div>
+                    <div class="office-viewer-chips" id="hotel-viewer-chips"></div>
+                    <div class="office-viewer-nav">
+                        <button class="office-nav-btn" id="hotel-prev">←</button>
+                        <span class="office-nav-counter" id="hotel-counter"></span>
+                        <button class="office-nav-btn" id="hotel-next">→</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ HOTEL FULLSCREEN LIGHTBOX ══ -->
+    <div id="hotel-lightbox" class="office-lightbox">
+        <button class="lightbox-close" id="hotel-lightbox-close">✕</button>
+        <button class="lightbox-arrow lightbox-prev" id="hotel-lightbox-prev">‹</button>
+        <div class="lightbox-imgwrap">
+            <img id="hotel-lightbox-img" src="" alt=""/>
+        </div>
+        <button class="lightbox-arrow lightbox-next" id="hotel-lightbox-next">›</button>
+        <div class="lightbox-caption" id="hotel-lightbox-caption"></div>
+    </div>
+
+    <!-- ══ HOTEL PDF VIEWER OVERLAY ══ -->
+    <div id="hotel-pdf-overlay" class="office-pdf-overlay">
+        <div class="office-pdf-modal">
+            <div class="office-pdf-header">
+                <div class="office-pdf-title-wrap">
+                    <i class="fas fa-file-pdf" style="color:var(--gold);margin-right:10px;"></i>
+                    <span id="hotel-pdf-title"></span>
+                </div>
+                <div class="office-pdf-header-actions">
+                    <a id="hotel-pdf-download" href="#" download class="pdf-action-btn" title="Download PDF">
+                        <i class="fas fa-download"></i> Download
+                    </a>
+                    <a id="hotel-pdf-open" href="#" target="_blank" class="pdf-action-btn" title="Open in new tab">
+                        <i class="fas fa-external-link-alt"></i> Open
+                    </a>
+                    <button id="hotel-pdf-close" class="office-modal-close" title="Close">✕</button>
+                </div>
+            </div>
+            <div class="office-pdf-body">
+                <iframe id="hotel-pdf-frame" src="" title="PDF Viewer"></iframe>
+                <div class="pdf-fallback" id="hotel-pdf-fallback">
+                    <i class="fas fa-file-pdf"></i>
+                    <p>Your browser can't display this PDF inline.</p>
+                    <a id="hotel-pdf-fallback-link" href="#" target="_blank" class="btn btn-primary" style="margin-top:16px;">
+                        <i class="fas fa-external-link-alt"></i> Open PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ GENERIC PLANS MODAL (shared by Kitchen & Bathroom) ══ -->
+    <div id="generic-modal-overlay" class="office-modal-overlay">
+        <div class="office-modal">
+            <div class="office-modal-header">
+                <div>
+                    <div class="office-modal-tag" id="generic-modal-tag">Residential</div>
+                    <div class="office-modal-title" id="generic-modal-title">Plans</div>
+                </div>
+                <button class="office-modal-close" id="generic-modal-close">✕</button>
+            </div>
+            <div class="office-thumb-strip" id="generic-thumb-strip"></div>
+            <div class="office-modal-viewer">
+                <div class="office-viewer-imgwrap">
+                    <img id="generic-viewer-img" src="" alt=""/>
+                    <div class="office-viewer-actions">
+                        <button class="office-fullscreen-btn" id="generic-fullscreen-btn" title="View fullscreen">
+                            <i class="fas fa-expand-alt"></i>
+                        </button>
+                        <button class="office-pdf-btn" id="generic-pdf-btn" title="View PDF" style="display:none;">
+                            <i class="fas fa-file-pdf"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="office-viewer-info">
+                    <div class="office-viewer-name" id="generic-viewer-name"></div>
+                    <div class="office-viewer-desc" id="generic-viewer-desc"></div>
+                    <div class="office-viewer-chips" id="generic-viewer-chips"></div>
+                    <div class="office-viewer-nav">
+                        <button class="office-nav-btn" id="generic-prev">←</button>
+                        <span class="office-nav-counter" id="generic-counter"></span>
+                        <button class="office-nav-btn" id="generic-next">→</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ GENERIC FULLSCREEN LIGHTBOX ══ -->
+    <div id="generic-lightbox" class="office-lightbox">
+        <button class="lightbox-close" id="generic-lightbox-close">✕</button>
+        <button class="lightbox-arrow lightbox-prev" id="generic-lightbox-prev">‹</button>
+        <div class="lightbox-imgwrap">
+            <img id="generic-lightbox-img" src="" alt=""/>
+        </div>
+        <button class="lightbox-arrow lightbox-next" id="generic-lightbox-next">›</button>
+        <div class="lightbox-caption" id="generic-lightbox-caption"></div>
+    </div>
+
+    <!-- ══ GENERIC PDF VIEWER OVERLAY ══ -->
+    <div id="generic-pdf-overlay" class="office-pdf-overlay">
+        <div class="office-pdf-modal">
+            <div class="office-pdf-header">
+                <div class="office-pdf-title-wrap">
+                    <i class="fas fa-file-pdf" style="color:var(--gold);margin-right:10px;"></i>
+                    <span id="generic-pdf-title"></span>
+                </div>
+                <div class="office-pdf-header-actions">
+                    <a id="generic-pdf-download" href="#" download class="pdf-action-btn" title="Download PDF">
+                        <i class="fas fa-download"></i> Download
+                    </a>
+                    <a id="generic-pdf-open" href="#" target="_blank" class="pdf-action-btn" title="Open in new tab">
+                        <i class="fas fa-external-link-alt"></i> Open
+                    </a>
+                    <button id="generic-pdf-close" class="office-modal-close" title="Close">✕</button>
+                </div>
+            </div>
+            <div class="office-pdf-body">
+                <iframe id="generic-pdf-frame" src="" title="PDF Viewer"></iframe>
+                <div class="pdf-fallback" id="generic-pdf-fallback">
+                    <i class="fas fa-file-pdf"></i>
+                    <p>Your browser can't display this PDF inline.</p>
+                    <a id="generic-pdf-fallback-link" href="#" target="_blank" class="btn btn-primary" style="margin-top:16px;">
+                        <i class="fas fa-external-link-alt"></i> Open PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ PROJECT IMAGE LIGHTBOX ══ -->
+    <div id="img-lightbox" class="img-lightbox">
+        <div class="img-lightbox-bar">
+            <button class="img-lb-back" id="img-lb-back" title="Back"><i class="fas fa-arrow-left"></i> Back</button>
+            <span class="img-lb-title" id="img-lb-title"></span>
+            <button class="img-lb-close" id="img-lb-close" title="Close">✕</button>
+        </div>
+        <div class="img-lb-body">
+            <img id="img-lb-img" src="" alt=""/>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
